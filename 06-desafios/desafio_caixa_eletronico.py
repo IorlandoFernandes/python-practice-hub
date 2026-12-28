@@ -1,9 +1,20 @@
+
+"""
+Desafio : Simulador de Caixa Eletrônico (v1 - Condicionais)
+
+Enunciado:
+Faça um programa para um caixa eletrônico. O programa deverá perguntar ao
+usuário o valor do saque e depois informar quantas notas de cada valor
+serão fornecidas.
+- Notas disponíveis: R$ 100, R$ 50, R$ 10, R$ 5 e R$ 1.
+- Valor mínimo: R$ 10 | Valor máximo: R$ 600.
+"""
 print("=== SIMULADOR DE CAIXA ELETRÔNICO ===")
 print("Cédulas disponíveis: R$ 100, R$ 50, R$ 20, R$ 10 e R$ 5\n")
 
-valor = int(input("Digite o valor do saque (entre R$ 10 e R$ 600): R$ "))
+valor = int(input("Digite o valor do saque (entre R$ 10 e R$ 1000): R$ "))
 
-if 10 <= valor <= 600:
+if 10 <= valor <= 1000:
     print("São necessárias:")
     restante = valor
 
@@ -30,4 +41,4 @@ if 10 <= valor <= 600:
     if restante >= 1:
         print(f"{restante} nota(s) de R$ 1")
 else:
-    print("Informe um valor entre 10 e 600 reais.")
+    print("Informe um valor entre 10 e 1000 reais.")
